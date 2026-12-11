@@ -1,9 +1,10 @@
 # Task Manager
 
-A full-stack Task Management application built with **Clean Architecture** and designed with a strong focus on maintainability, separation of concerns, and scalable code organization.
+A full-stack Task Management application built with **Clean Architecture**, with a strong focus on maintainability, separation of concerns, and scalable code organization.
 
 The project allows users to create and manage teams, invite members, search for users, and manage tasks through a structured backend architecture.
 
+**See Live:** https://task-flow-jet-iota-78.vercel.app/
 ---
 
 ## 🚀 Features
